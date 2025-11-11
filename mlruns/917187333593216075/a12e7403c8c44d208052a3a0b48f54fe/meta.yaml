@@ -1,0 +1,14 @@
+artifact_uri: file:///workspaces/MLIP_WK8_attempt2/mlruns/917187333593216075/a12e7403c8c44d208052a3a0b48f54fe/artifacts
+end_time: 1762863987199
+entry_point_name: ''
+experiment_id: '917187333593216075'
+lifecycle_stage: active
+run_id: a12e7403c8c44d208052a3a0b48f54fe
+run_name: RandomForest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762863963124
+status: 3
+tags: []
+user_id: codespace
